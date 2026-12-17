@@ -1,0 +1,58 @@
+import { LevelInfo } from '../types/vocab';
+
+export const CEFR_LEVELS: LevelInfo[] = [
+  {
+    code: 'A1',
+    nameEn: 'Beginner',
+    nameKu: 'دەستپێکەر',
+    color: 'text-teal-700 dark:text-teal-400',
+    bgLight: 'text-teal-700 dark:text-teal-400',
+    descriptionKu: 'پەیڤێن ڕۆژانە یێن دەستپێکی و پێدڤی بۆ ئاخفتنێ',
+    targetCount: 600,
+  },
+  {
+    code: 'A2',
+    nameEn: 'Elementary',
+    nameKu: 'سەرەتایی',
+    color: 'text-sky-700 dark:text-sky-400',
+    bgLight: 'text-sky-700 dark:text-sky-400',
+    descriptionKu: 'پەیڤێن خێزان، جهـ، بازاڕ و ژیانا ڕۆژانە',
+    targetCount: 800,
+  },
+  {
+    code: 'B1',
+    nameEn: 'Intermediate',
+    nameKu: 'ناڤین',
+    color: 'text-indigo-700 dark:text-indigo-400',
+    bgLight: 'text-indigo-700 dark:text-indigo-400',
+    descriptionKu: 'دانوستاندن ل سەر کار، خەون، سەفەر و بیرۆکەکان',
+    targetCount: 1000,
+  },
+  {
+    code: 'B2',
+    nameEn: 'Upper Intermediate',
+    nameKu: 'سەروو ناڤین',
+    color: 'text-violet-700 dark:text-violet-400',
+    bgLight: 'text-violet-700 dark:text-violet-400',
+    descriptionKu: 'ئاخفتنا ڕەوان، نڤیسینا بابەتێن ئاڵۆز و شڕۆڤەکرن',
+    targetCount: 1000,
+  },
+  {
+    code: 'C1',
+    nameEn: 'Advanced',
+    nameKu: 'پێشکەفتی',
+    color: 'text-rose-700 dark:text-rose-400',
+    bgLight: 'text-rose-700 dark:text-rose-400',
+    descriptionKu: 'پەیڤێن ئەکادیمی، یاسایی و ئەدەبیاتی یێن کویر',
+    targetCount: 900,
+  },
+  {
+    code: 'C2',
+    nameEn: 'Mastery',
+    nameKu: 'شارەزا',
+    color: 'text-amber-700 dark:text-amber-400',
+    bgLight: 'text-amber-700 dark:text-amber-400',
+    descriptionKu: 'ئاستێ هەرە بلند یێ زمانزانی و دەربڕینا نەیتیڤ',
+    targetCount: 700,
+  },
+];

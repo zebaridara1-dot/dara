@@ -1,0 +1,6 @@
+{
+  "name": "پڕۆژێ نوى یێ وێبسایتێ",
+  "description": "وێبسایتەکێ مۆدێرن و بلەز ب زمانێ شیرینێ کوردی (بادینی)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
