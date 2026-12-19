@@ -220,8 +220,11 @@ export function CurtainMenu({
                     </div>
                   </div>
                   <div>
-                    <div className="text-sm sm:text-base font-extrabold text-blue-950 dark:text-white leading-tight">
-                      {ui.brandTitle}
+                    <div className="text-sm sm:text-base font-extrabold text-blue-950 dark:text-white leading-tight flex items-center gap-1.5">
+                      <span>{ui.brandTitle}</span>
+                      <span className="inline-flex items-center justify-center w-5 h-5 rounded-lg bg-gradient-to-br from-blue-600 to-purple-600 text-white font-en font-black text-[11px] shadow-xs ring-1 ring-white/50 select-none">
+                        D
+                      </span>
                     </div>
                     <div className="text-[11px] sm:text-xs font-semibold text-purple-700 dark:text-purple-300 flex items-center gap-1">
                       <Sparkles className="w-3 h-3 text-blue-600 dark:text-blue-300" />
